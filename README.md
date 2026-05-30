@@ -4,6 +4,14 @@ HabitFlow is a beautiful, offline-first mobile application built with React Nati
 
 ---
 
+## 📲 Quick Download
+
+You can download and install the pre-compiled Android APK directly to run and test the application on your device:
+
+👉 **[Download Habit Tracker Android APK (Google Drive)](https://drive.google.com/file/d/1xrxpse4cpFKNIAk4V9ScpSUFDzhQ1w87/view?usp=sharing)**
+
+---
+
 ## ✨ Features
 
 * **⚡ Offline-First Architecture**: Your data resides completely on your device using `AsyncStorage`. There are zero load screens, zero server dependencies, and immediate responsiveness.
